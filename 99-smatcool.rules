@@ -1,0 +1,2 @@
+# QTKeJi SmatCool USB screen: let the logged-in user talk to it, keep USB autosuspend off.
+SUBSYSTEM=="usb", ATTR{idVendor}=="2a55", ATTR{idProduct}=="9990", TAG+="uaccess", MODE="0660", ATTR{power/control}="on"
